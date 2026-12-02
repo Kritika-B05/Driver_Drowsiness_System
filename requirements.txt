@@ -1,0 +1,10 @@
+opencv-python>=4.5.5
+mediapipe>=0.10.0
+numpy>=1.21.0
+playsound==1.2.2
+pygame>=2.1.0
+geocoder>=1.38.1
+requests>=2.31.0
+twilio>=8.0.0
+cloudinary>=1.36.0
+python-dotenv>=1.0.0
