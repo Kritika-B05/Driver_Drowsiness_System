@@ -1,5 +1,15 @@
 # 🚗 Driver Drowsiness & Yawning Detection System
 
+# PlantCare AI
+
+**Created by: Kritika Bunkar**
+
+B.Tech CSE (AI & DS)
+AKS University
+
+## About Project
+AI-based real-time drowsiness detection using Python, OpenCV and MediaPipe.
+
 A **real-time Driver Drowsiness and Yawning Detection System** built using **OpenCV**, **MediaPipe**, and **Python**.  
 The system continuously monitors the driver’s **eyes and mouth** using a webcam to detect **fatigue or yawning**.  
 If drowsiness is detected, it **plays an alarm**, **captures a screenshot**, and optionally **sends a WhatsApp alert with the driver’s location and image** via **Twilio** and **Cloudinary**.
