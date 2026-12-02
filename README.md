@@ -1,7 +1,5 @@
 # 🚗 Driver Drowsiness & Yawning Detection System
 
-# PlantCare AI
-
 **Created by: Kritika Bunkar**
 
 B.Tech CSE (AI & DS)
